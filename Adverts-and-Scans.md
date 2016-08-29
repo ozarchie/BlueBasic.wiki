@@ -27,12 +27,32 @@ A device which is discoverable can either be in **Limited** Discoverable Mode or
 
 20 ADVERT NAME "Honda"
 
-21 ADVERT "25FB9E91-1616-448D-B5A3-F70A64BDA73A"
+30 ADVERT "25FB9E91-1616-448D-B5A3-F70A64BDA73A"
 
-22 ADVERT CUSTOM "FF 4C 00 02 15" "74 27 8B DA B6 44 45 20 8F 0C 72 0E AF 05 99 35" M "00"
+40 ADVERT CUSTOM "FF 4C 00 02 15" "74 27 8B DA B6 44 45 20 8F 0C 72 0E AF 05 99 35" M "00"
 
-30 ADVERT END
+50 ADVERT END
+
+-------------------------------------------------
 
 130 SCAN NAME "iBeacon"
 
 140 SCAN END
+
+--------------------------------------------------
+
+10 DIM A(4)
+
+20 A(0) = 3
+
+30 A(1) = 3
+
+40 A(2) = 240
+
+50 A(3) = 255
+
+60 ADVERT GENERAL
+
+70 ADVERT CUSTOM A
+
+80 ADVERT END

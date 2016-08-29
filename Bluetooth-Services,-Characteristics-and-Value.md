@@ -17,3 +17,19 @@ Services, Characteristics and Descriptors are organised in a hierarchy with Serv
 A Service is a container for logically related Bluetooth data items. Those data items are in fact called Characteristics.
 
 Characteristics are items of data which relate to a particular internal state of the device or perhaps some state of the environment which the device can measure using a sensor. Sometimes Characteristics represent configuration data such as the frequency at which you want something to be measured.
+
+## Examples
+
+// Identify the GATT Service 25FB9E91-1616-448D-B5A3-F70A64BDA73A
+
+40 GATT SERVICE "25FB9E91-1616-448D-B5A3-F70A64BDA73A"
+
+// Identify the Characteristic D8ABBBE7-F10B-4EC3-B781-DBCBD2334400 as having two states
+
+50 GATT CHARACTERISTIC "D8ABBBE7-F10B-4EC3-B781-DBCBD2334400" "On/Off"
+
+// When the characteristic is written call the sub-routine
+
+60 GATT READ WRITE A ONWRITE GOSUB 200
+
+70 GATT END

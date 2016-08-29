@@ -5,7 +5,35 @@
 `<variable> = BTPEEK(<key>)`
 
 ## Description
-...
+Directly change the values of the BLE keys.
+* "ADVERT_ENABLED"
+* "MIN_CONN_INTERVAL"
+* "MAX_CONN_INTERVAL"
+* "SLAVE_LATENCY"
+* "TIMEOUT_MULTIPLIER"
+* "LIM_DISC_ADV_INT_MIN"
+* "LIM_DISC_ADV_INT_MAX"
+* "GEN_DISC_ADV_INT_MIN"
+* "GEN_DISC_ADV_INT_MAX"
+* "TXPOWER"
+* "RXGAIN"
+* "DEV_ADDRESS"
+* "GEN_DISC_ADV_MIN"
+* "LIM_ADV_TIMEOUT"
+* "PASSCODE"
+* "BONDING_ENABLED"
+* "POWER"
 
-## Example
-...
+## Examples
+
+13 // "3200 = Advertise every 2 seconds"
+
+15 T = 3200
+
+20 BTPOKE LIM_DISC_ADV_INT_MIN, T
+
+30 BTPOKE LIM_DISC_ADV_INT_MAX, T
+
+40 BTPOKE GEN_DISC_ADV_INT_MIN, T
+
+50 BTPOKE GEN_DISC_ADV_INT_MAX, T

@@ -11,6 +11,13 @@
 `ADVERT|SCAN END`
 
 ## Description
+Bluetooth Smart has two ways of communicating. The first one is using advertisements, where a BLE peripheral device broadcasts packets to every device around it. The receiving device can then act on this information or connect to receive more information. The second way to communicate is to receive packets using a connection, where both the peripheral and central send packets.
+
+When a BLE peripheral device is in advertising mode, advertising packets are sent periodically on each advertising channel. The time interval between packets has both a fixed interval and a random delay.
+
+When a BLE peripheral device is responding to a scan request, the Scan Response packet has the same packet format as the advertisement, with the exception of the type on the higher layer indicating it’s a scan response instead of an advertisement. The scan response can provide the device name or other services not mentioned in the advertising packet.
+
+Beacons are BLE peripherals that use advertisements exclusively, without allowing connections.
 
 ## Examples
 

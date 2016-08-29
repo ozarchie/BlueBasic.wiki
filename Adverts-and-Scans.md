@@ -32,3 +32,7 @@ A device which is discoverable can either be in **Limited** Discoverable Mode or
 22 ADVERT CUSTOM "FF 4C 00 02 15" "74 27 8B DA B6 44 45 20 8F 0C 72 0E AF 05 99 35" M "00"
 
 30 ADVERT END
+
+130 SCAN NAME "iBeacon"
+
+140 SCAN END

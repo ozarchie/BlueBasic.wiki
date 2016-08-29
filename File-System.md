@@ -11,13 +11,18 @@
 `CLOSE <0-3>`
 
 ## Description
-The file system supports opening four files identified by the indices 0..3.
+The file system supports opening four streams identified by the indices 0..3 as filenames from 'A' to 'Z'
 
 The files may be opened in read, truncate(write) or append mode.
 
-Data can be written to, appended to, or read from the file.
+Data can be written to, appended to, or read from the file using the stream selector.
 
-The file length can be read.
+Note:
+
+26 files are supported, named A-Z. You can open the same file on two different streams, one for writing, one for reading.
+
+I am not sure how EOF works. It returns a value of 0 or 1, but does not seem to indicate that you have reached the end of data. (Opening a file in READ mode, EOF() always seems to return 0, while opening a file in TRUNCATE|APPEND mode EOF() returns 1?)
+
 
 ## Examples
 10 OPEN 0, TRUNCATE "A"
@@ -26,13 +31,13 @@ The file length can be read.
 
 21 CLOSE 0
 
-22 OPEN 0, READ "A"
+22 OPEN 1, READ "A"
 
-30 READ # 0, B
+30 READ # 1, B
 
-40 L = EOF(0)
+40 L = EOF(1)
 
-50 CLOSE 0
+50 CLOSE 1
 
 
 

@@ -10,8 +10,8 @@
 5. READ       Read a single byte
 6. READ ADC   Read the ADC
 7. TIMEOUT    Set the READ/ADC/PULSE timing
-8. WAIT LOW   Wait til the wire goes low
-9. WAIT HIGH  Wait til the wire goes high
+8. WAIT LOW   Wait until the wire goes low, maximum set by TIMEOUT
+9. WAIT HIGH  Wait until the wire goes high, maximum set by TIMEOUT
 10. WAIT      Wait for microseconds
 11. PULSE     Read bits into byte array variable
 

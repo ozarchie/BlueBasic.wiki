@@ -23,6 +23,7 @@ Note:
 
 I am not sure how EOF works. It returns a value of 0 or 1, but does not seem to indicate that you have reached the end of data. (Opening a file in READ mode, EOF() always seems to return 0, while opening a file in TRUNCATE|APPEND mode EOF() returns 1?)
 
+_Okay, the persistent data store/file system just landed. It provides the basics - file open, close, read, truncate, append, write, etc. Currently I'm supporting four simultaneously opened files from a choice of 26 named files (A to Z). Files are organized as up to 255 records, each record being up to 250 bytes long (so, more space than there's FLASH to support)._
 
 ## Examples
 10 OPEN 0, TRUNCATE "A"

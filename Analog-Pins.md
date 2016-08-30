@@ -8,16 +8,20 @@
 `ANALOG RESOLUTION, 8|10|12|14`  
 
 ## Description
-
+### Pin Names
 The CC254X has many input and output pins which can be used in a program. These are managed in three groups, P0, P1 and P2. P0 and P1 have 8 pins each (0 to 7) while P2 has 5 pins (0 to 5). How each pin is used can be set independently of other pins, but there are a few occasions when pins in the same group must have the same properties. For example, if one pin in group P0 is set to PULLUP, then no other pin in that group can be set to PULLDOWN.
 
-Pins are addressed by group, and pin within that group:
+Pins are addressed by group, and pin within that group:  
+[BlueBasic pin naming convention](Pin-names-and-uses)
+  
+Examples:  
 
 | BASIC | CC254X |
 --------|---------
-| P0(0) | Pin P0_0 ([naming convention](Pin-names-and-uses)) |
+| P0(0) | Pin P0_0 |
 | P1(7) | Pin P1_7 |
 | P2(0) | Pin P2_0 |
+
 
 ### Inputs
 `PINMODE P0(0) INPUT`  set a pin for input  

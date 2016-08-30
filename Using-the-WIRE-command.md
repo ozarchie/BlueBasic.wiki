@@ -3,24 +3,25 @@
 `WIRE P<0-2>(<variable>) | OUTPUT | INPUT | LOW | HIGH | READ <variable> | READ ADC <variable> | TIMEOUT <microseconds> | WAIT LOW <variable> | WAIT HIGH <variable> | WAIT <microseconds> | PULSE <variable> | END`
 
 ## Description
-1. OUTPUT
-2. INPUT
-3. LOW
-4. HIGH
-5. READ
-6. READ ADC
-7. TIMEOUT
-8. WAIT LOW
-9. WAIT HIGH
-10. WAIT
-11. PULSE
+1. OUTPUT     Set OUTPUT mode
+2. INPUT      Set INPUT mode
+3. LOW        Set the pin LOW
+4. HIGH       Set the pin HIGH
+5. READ       Read a single byte
+6. READ ADC   Read the ADC
+7. TIMEOUT    Set the READ/ADC/PULSE timing
+8. WAIT LOW   Wait til the wire goes low
+9. WAIT HIGH  Wait til the wire goes high
+10. WAIT      Wait for microseconds
+11. PULSE     Read bits into byte array variable
 
 ## Examples
 
-1015 PINMODE P1(4) INPUT PULLUP
+`1015 PINMODE P1(4) INPUT PULLUP`  
+`1020 WIRE P1(4) OUTPUT, HIGH, LOW, WAIT 1000, INPUT, PULSE B, OUTPUT HIGH, END`
 
-1020 WIRE P1(4) OUTPUT, HIGH, LOW, WAIT 1000, INPUT, PULSE B, OUTPUT HIGH, END
 
-
-This line outputs a 1000us start pulse to the device attached to P1_4, and then reads back the sequence of pulses from the device into the array B. B can then we reassembled into the temperature value.
+This line outputs a 1000us start pulse to the device attached to P1_4, and then reads back the sequence of pulses from the device into the array B.  
+The number of reads is determined by the size of the PULSE <variable>.  
+B can then be reassembled into the temperature value.
 

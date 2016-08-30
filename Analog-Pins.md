@@ -20,27 +20,19 @@ Pins are addressed by group, and pin within that group:
 | P2(0) | Pin P2_0 |
 
 ### Inputs
+`PINMODE P0(0) INPUT`  set a pin for input  
+`P = P0(0)`          read the pin,    
+`PRINT P`            and display it    
+The value 0 or 1 will be returned.
 
-To set a pin for input do the following:
-
-`PINMODE P0(0) INPUT`
-
-This sets pin P0(0) as a digital input pin. If this pin is now read:
-
-`PRINT P0(0)`
-
-The value 0 or 1 will be returned. Input pins have the option of being pulled up or pulled down:
-
-`PINMODE P0(0) INPUT PULLUP`
-
+Input pins have the option of being pulled up or pulled down:  
+`PINMODE P0(0) INPUT PULLUP`  
 If the pin is floating, it will now be pulled up internally and so will read as "1" unless actively pulled down by an external device.
+`PINMODE P0(0) INPUT PULLDOWN`  
+If the pin is floating, it will now be pulled down internally and so will read as "0" unless actively pulled up by an external device.
 
 ### Outputs
-
-To set a pin for output do the following:
-
-`PINMODE P0(0) OUTPUT`
-
+`PINMODE P0(0) OUTPUT`  set a pin for output
 To set the value of the pin do the following:
 
 `P(0) = 1`

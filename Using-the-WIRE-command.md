@@ -3,17 +3,17 @@
 `WIRE P<0-2>(<variable>) | OUTPUT | INPUT | LOW | HIGH | READ <variable> | READ ADC <variable> | TIMEOUT <microseconds> | WAIT LOW <variable> | WAIT HIGH <variable> | WAIT <microseconds> | PULSE <variable> | END`
 
 ## Description
-OUTPUT
-INPUT
-LOW
-HIGH
-READ
-READ ADC
-TIMEOUT
-WAIT LOW
-WAIT HIGH
-WAIT
-PULSE
+1. OUTPUT
+2. INPUT
+3. LOW
+4. HIGH
+5. READ
+6. READ ADC
+7. TIMEOUT
+8. WAIT LOW
+9. WAIT HIGH
+10. WAIT
+11. PULSE
 
 ## Examples
 

@@ -1,10 +1,14 @@
 ## Syntax
 
-`WIRE P<0-2>(<variable>) | OUTPUT | INPUT | LOW | HIGH | READ <variable> | READ ADC <variable> | TIMEOUT <microseconds> | WAIT LOW <variable> | WAIT HIGH <variable> | WAIT <microseconds> | PULSE <variable> | END`
+**`WIRE P<0-2>(<variable>) | OUTPUT | INPUT | LOW | HIGH | READ <variable> | READ ADC <variable> | TIMEOUT <microseconds> | WAIT LOW <variable> | WAIT HIGH <variable> | WAIT <microseconds> | PULSE <variable> | END`**
 
 ## Description
-1. OUTPUT     Set OUTPUT mode
-2. INPUT      Set INPUT mode
+This command allows reading sequential data from a pin by specifying a start sequence, typically used in simple one-wire interfaces, and then issuing read, readadc, or readmultiple sequences.  The default count is set by the size of the variable/array used.  
+It does **NOT** allow writing to the pin, so **ONEWIRE** devices are not supported.
+
+0. P          Select the pin e.g. P0(0)
+1. OUTPUT     Set pin to OUTPUT mode
+2. INPUT      Set pin to INPUT mode
 3. LOW        Set the pin LOW
 4. HIGH       Set the pin HIGH
 5. READ       Read a single byte

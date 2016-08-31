@@ -1,7 +1,6 @@
 ## Syntax
 
-`SPI MASTER <port>, <mode>, LSB|MSB <speed in MHz> [, <wordsize>]`
-
+`SPI MASTER <port>, <mode>, LSB|MSB <speed in MHz> [, <wordsize>]`  
 `SPI TRANSFER <pin> <array variable>`
 
 ## Description

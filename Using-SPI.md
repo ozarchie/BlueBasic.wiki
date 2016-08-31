@@ -15,8 +15,7 @@ The SPI is configured as follows:
 `SPI MASTER 0, 0, MSB 1`  
 
 This configures the SPI interface to use port 0, SPI mode 0, most significant bit first, and running at 1Mhz. Other options are:  
-### Port
-
+### Port  
 | port | USART                 |
 -------|------------------------
 | 0    | USART 0               |
@@ -25,9 +24,9 @@ This configures the SPI interface to use port 0, SPI mode 0, most significant bi
 | 3    | USART 1, alternate    |
 
 See pinout reference for more information.
+([naming convention](Pin-names-and-uses))   
 
-### SPI mode
-
+### SPI mode  
 | mode | CPOL | CPHA |
 -------|------|-------
 | 0    | 0    | 0    |
@@ -35,8 +34,7 @@ See pinout reference for more information.
 | 2    | 1    | 0    |
 | 3    | 1    | 1    |
 
-### SPI endian
-
+### SPI endian  
 | Endian |                          |
 ---------|---------------------------
 | LSB    | bit 0 read/written first |

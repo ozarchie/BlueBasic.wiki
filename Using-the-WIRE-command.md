@@ -28,7 +28,7 @@ It does **NOT** allow writing to the pin, so **ONEWIRE** devices are not support
 `1020 WIRE P1(4) OUTPUT, HIGH, LOW, WAIT 1000, INPUT, PULSE B, OUTPUT HIGH, END`
 
 
-This line outputs a 1000us start pulse to the device attached to P1_4, and then reads back the sequence of pulses from the device into the array B.  
+This line outputs a 1000us start pulse to the device attached to P1_4, and then reads back the sequence of bits from the device into the array B.  
 The number of reads is determined by the size of the PULSE <variable>.  
-B can then be reassembled into the temperature value.
+B can then be reassembled into the returned value.
 

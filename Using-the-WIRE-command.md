@@ -3,21 +3,23 @@
 **`WIRE P<0-2>(<variable>) | OUTPUT | INPUT | LOW | HIGH | READ <variable> | READ ADC <variable> | TIMEOUT <microseconds> | WAIT LOW <variable> | WAIT HIGH <variable> | WAIT <microseconds> | PULSE <variable> | END`**
 
 ## Description
-This command allows reading sequential data from a pin by specifying a start sequence, typically used in simple one-wire interfaces, and then issuing read, readadc, or readmultiple sequences.  The default count is set by the size of the variable/array used.  
+WIRE is a aanon protocol for connecting certain peripheral devices such as the DHT11 or DHT22. BlueBasic WIRE command allows reading sequential data from a pin by specifying a start sequence, typically used in simple one-wire interfaces, and then issuing read, readadc, or readmultiple sequences.  The default count is set by the size of the variable/array used.  
 It does **NOT** allow writing to the pin, so **ONEWIRE** devices are not supported.
 
-0. P          Select the pin e.g. P0(0)
-1. OUTPUT     Set pin to OUTPUT mode
-2. INPUT      Set pin to INPUT mode
-3. LOW        Set the pin LOW
-4. HIGH       Set the pin HIGH
-5. READ       Read a single byte
-6. READ ADC   Read the ADC
-7. TIMEOUT    Set the READ/ADC/PULSE timing
-8. WAIT LOW   Wait until the wire goes low, maximum set by TIMEOUT
-9. WAIT HIGH  Wait until the wire goes high, maximum set by TIMEOUT
-10. WAIT      Wait for microseconds
-11. PULSE     Read bits into byte array variable
+| Parameter   | Function                 |
+--------------|---------------------------
+| P           | Select the pin e.g. P0(0)|
+| OUTPUT      | Set pin to OUTPUT mode   |
+| INPUT       | Set pin to INPUT mode    |
+| LOW         | Set the pin LOW          |
+| HIGH        | Set the pin HIGH |
+| READ        | Read a single byte |
+| READ ADC    | Read the ADC |
+| TIMEOUT     | Set the READ/ADC/PULSE timing |
+| WAIT LOW    | Wait until the wire goes low, maximum set by TIMEOUT |
+| WAIT HIGH   | Wait until the wire goes high, maximum set by TIMEOUT |
+| WAIT        | Wait for microseconds |
+| PULSE       | Read bits into byte array variable |
 
 ## Examples
 

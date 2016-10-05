@@ -38,3 +38,11 @@ This service exposes nine characteristics, which identify the device, software r
 - UUID 2A2A Read Value: 0xFE006578706572696D656E74616C
 - UUID 2A50 Read Value: 0x010D0000001001
 
+## 25FB9E91-1616-448D-B5A3-F70A64BDA73A
+
+I think this is the serial connect service.
+It exposes two characteristics:
+- UUID C3FBC9E2-676B-9FB5-3749-2F471DCF07B2 
+You can subscribe and read. If you subscribe it appears to return the same data as the console sees in BlueBasic
+- UUID D6AF9B3C-FE92-1CB2-F74B-7AFB7DE57E6D
+You can write values here, but I am not sure what gets written. It has the capability to crash the stored basic program, and to cause a firmware upgrade. Who knows ???

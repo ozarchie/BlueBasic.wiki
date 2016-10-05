@@ -3,8 +3,9 @@
 **`WIRE P<0-2>(<variable>) | OUTPUT | INPUT | LOW | HIGH | READ <variable> | READ ADC <variable> | TIMEOUT <microseconds> | WAIT LOW <variable> | WAIT HIGH <variable> | WAIT <microseconds> | PULSE <variable> | END`**
 
 ## Description
-WIRE is a aanon protocol for connecting certain peripheral devices such as the DHT11 or DHT22. BlueBasic WIRE command allows reading sequential data from a pin by specifying a start sequence, typically used in simple one-wire interfaces, and then issuing read, readadc, or readmultiple sequences.  The default count is set by the size of the variable/array used.  
-It does **NOT** allow writing to the pin, so **ONEWIRE** devices are not supported.
+WIRE is a protocol for connecting certain peripheral devices such as the DHT11 or DHT22. BlueBasic WIRE command allows reading sequential data from a pin by specifying a start sequence, typically used in simple one-wire interfaces, and then issuing read, readadc, or readmultiple sequences.  The default count is set by the size of the variable/array used.
+ 
+It does **NOT** allow writing data serially to the pin, so **ONEWIRE** devices are not supported.
 
 | Parameter   | Function                 |
 --------------|---------------------------

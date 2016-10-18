@@ -1,6 +1,6 @@
 ## Syntax
 
-`CONFIG POWER, <level>`
+`CONFIG POWER, <level>`  
 `CONFIG MILLIS, <time>`  
 
 ## Description

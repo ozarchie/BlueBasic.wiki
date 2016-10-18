@@ -9,6 +9,7 @@ Blue Basic is a BASIC interpreter design to run on the Texas Instrument CC2540 a
  * [Consoles](Consoles)
 * Basic BASIC
  * Hello World
+ * [Configuration](CONFIG)
  * [Variables](Variables)
  * [Loops](Loops)
  * [Conditionals](Conditionals)

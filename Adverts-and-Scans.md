@@ -1,14 +1,10 @@
 ## Syntax
 
-`ADVERT|SCAN GENERAL|LIMITED`
-
-`ADVERT|SCAN NAME "<name>"`
-
-`ADVERT|SCAN "<service uuid>"`
-
-`ADVERT|SCAN CUSTOM "<sequence of 2-digit hex values>"`
-
-`ADVERT|SCAN END`
+`ADVERT|SCAN GENERAL|LIMITED`  
+`ADVERT|SCAN NAME "<name>"`  
+`ADVERT|SCAN "<service uuid>"`  
+`ADVERT|SCAN CUSTOM "<sequence of 2-digit hex values>"`  
+`ADVERT|SCAN END`  
 
 ## Description
 Bluetooth Smart has two ways of communicating. The first one is using **advertisements**, where a BLE peripheral device broadcasts packets to every device around it. The receiving device can then act on this information or connect to receive more information. The second way to communicate is to receive packets using a connection, where both the peripheral and central send packets.
@@ -22,37 +18,25 @@ _**Beacons**_ are BLE peripherals that use advertisements exclusively, without a
 A device which is discoverable can either be in **Limited** Discoverable Mode or **General** Discoverable Mode. Limited Discoverable Mode is used to suggest that the device should have a high priority to scanning devices and often the advertising interval used when in this mode is faster than when in the General Discoverable Mode. A device will be in Limited Discoverable Mode for a limited time only and the core specification recommends this be no more than one minute.
 
 ## Examples
-
-10 ADVERT GENERAL
-
-20 ADVERT NAME "Honda"
-
-30 ADVERT "25FB9E91-1616-448D-B5A3-F70A64BDA73A"
-
-40 ADVERT CUSTOM "FF 4C 00 02 15" "74 27 8B DA B6 44 45 20 8F 0C 72 0E AF 05 99 35" M "00"
-
-50 ADVERT END
+<i>
+10 ADVERT GENERAL  
+20 ADVERT NAME "Honda"  
+30 ADVERT "25FB9E91-1616-448D-B5A3-F70A64BDA73A"  
+40 ADVERT CUSTOM "FF 4C 00 02 15" "74 27 8B DA B6 44 45 20 8F 0C 72 0E AF 05 99 35" M "00"  
+50 ADVERT END  </i>
 
 -------------------------------------------------
-
-130 SCAN NAME "iBeacon"
-
-140 SCAN END
+<i>
+130 SCAN NAME "iBeacon"  
+140 SCAN END  </i>
 
 --------------------------------------------------
-
-10 DIM A(4)
-
-20 A(0) = 3
-
-30 A(1) = 3
-
-40 A(2) = 240
-
-50 A(3) = 255
-
-60 ADVERT GENERAL
-
-70 ADVERT CUSTOM A
-
-80 ADVERT END
+<i>
+10 DIM A(4)  
+20 A(0) = 3  
+30 A(1) = 3  
+40 A(2) = 240  
+50 A(3) = 255  
+60 ADVERT GENERAL  
+70 ADVERT CUSTOM A  
+80 ADVERT END  </i>

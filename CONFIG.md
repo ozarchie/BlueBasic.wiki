@@ -11,8 +11,8 @@ Set the current millisecond timer.
 For example:
 
 ```
-1000 CONFIG POWER,1
-2000 CONFIG MILLIS,1000
+1000 CONFIG POWER, 1
+2000 CONFIG MILLIS, 1000
 
 ```
 

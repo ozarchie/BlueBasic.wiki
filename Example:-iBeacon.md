@@ -1,4 +1,4 @@
-### Example Captured advertisement data
+### Example Captured iBeacon advertisement data
 
 4C00 02 15 74278BDAB64445208F0C720EAF059935 0002 0004 C5
 
@@ -13,7 +13,7 @@ RSSI @ 1m (1 byte)
 
 ----------------------------------------------------
 
-###Advertisement Data Explanation
+###iBeacon Advertisement Data Explanation
 Apple Company Identifier (Little Endian), 0x004c  
 data type, 0x02 => iBeacon    
 data length, 0x15 = 21    

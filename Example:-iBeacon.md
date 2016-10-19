@@ -8,7 +8,7 @@ data length (1 byte)
 uuid (16 bytes)
 major (2 bytes)
 minor (2 bytes)
-RSSI @ 1m
+RSSI @ 1m (1 byte)  
 </i>
 
 ----------------------------------------------------

@@ -28,6 +28,6 @@ Sometimes Characteristics represent configuration data such as the frequency at 
 `60 // When the characteristic is written call the sub-routine    `  
 `61 GATT READ WRITE A ONWRITE GOSUB 200    `  
 `71 GATT END  `  
-`201 P1(1)=0  `  
+`201 P1(1)=A  `  
 `210 RETURN  `  
 

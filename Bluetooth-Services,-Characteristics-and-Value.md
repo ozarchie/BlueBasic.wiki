@@ -20,14 +20,14 @@ Sometimes Characteristics represent configuration data such as the frequency at 
 --------------------------------------------
 ## Examples
 ```
-`10 PINMODE P1(1) OUTPUT   `  
-`40 // Identify the GATT Service 25FB9E92-1616-448D-B5A3-F70A64BDA73A    `  
-`41 GATT SERVICE "25FB9E92-1616-448D-B5A3-F70A64BDA73A"    `  
-`50 // Identify the Characteristic D8ABBBE7-F10B-4EC3-B781-DBCBD2334400 as having two states    `  
-`51 GATT CHARACTERISTIC "D8ABBBE7-F10B-4EC3-B781-DBCBD2334400" "On/Off"    `  
-`60 // When the characteristic is written call the sub-routine    `  
-`61 GATT READ WRITE A ONWRITE GOSUB 200    `  
-`71 GATT END  `  
-`201 P1(1)=A  `  
-`210 RETURN  `  
+10 PINMODE P1(1) OUTPUT    
+40 // Identify the GATT Service 25FB9E92-1616-448D-B5A3-F70A64BDA73A      
+41 GATT SERVICE "25FB9E92-1616-448D-B5A3-F70A64BDA73A"      
+50 // Identify the Characteristic D8ABBBE7-F10B-4EC3-B781-DBCBD2334400 as having two states  
+51 GATT CHARACTERISTIC "D8ABBBE7-F10B-4EC3-B781-DBCBD2334400" "On/Off"      
+60 // When the characteristic is written call the sub-routine      
+61 GATT READ WRITE A ONWRITE GOSUB 200      
+71 GATT END    
+201 P1(1)=A    
+210 RETURN    
 ```

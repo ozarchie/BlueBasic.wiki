@@ -1,3 +1,31 @@
+### Captured advertisement data
+
+4C00 02 15 74278BDAB64445208F0C720EAF059935 0002 0004 C5
+
+<i>company identifier (2 bytes)
+type (1 byte)
+data length (1 byte)
+uuid (16 bytes)
+major (2 bytes)
+minor (2 bytes)
+RSSI @ 1m
+</i>
+
+----------------------------------------------------
+
+###Data Explanation
+Apple Company Identifier (Little Endian), 0x004c  
+data type, 0x02 => iBeacon    
+data length, 0x15 = 21    
+uuid: 74278BDAB64445208F0C720EAF059935    
+major: 0002    
+minor: 0004    
+measured power at 1 meter: 0xc5 = -59  
+
+-----------------------------------------------------
+
+###Example
+
 ```
 10 // "A Simple iBeacon service"
 20 DIM M(5)
@@ -8,7 +36,7 @@
 60 M(2) = 0
 61 M(3) = 4
 70 // "Power"
-80 M(4) = 0xC8
+80 M(4) = 0xC5
 90 ADVERT GENERAL
 100 ADVERT CUSTOM "FF 4C 00 02 15" "74 27 8B DA B6 44 45 20 8F 0C 72 0E AF 05 99 35" M "00"
 110 ADVERT END

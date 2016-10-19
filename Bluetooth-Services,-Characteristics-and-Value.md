@@ -5,6 +5,9 @@
 `GATT [READ|WRITE|WRITENORSP|NOTIFY|INDICATE] <variable> [ONREAD GOSUB <linenum>][ONWRITE GOSUB <linenum>]`  
 `GATT END`  
 
+
+***
+
 ## Description
 
 The BLE Generic Attribute Protocol allows you to read, write, and access data seamlessly. It’s a protocol for handling generic attributes. It manages Writing and Reading these attributes, as well as notifications when an attribute changes state. It is only available when the two BLE devices are connected to each other. To get the attributes, both devices need to exchange multiple packets, so the client discovers the services available and then reads their information. You can’t access GATT services and GATT characteristics when broadcasting because advertising is unidirectional.  
@@ -17,14 +20,14 @@ Sometimes Characteristics represent configuration data such as the frequency at 
 --------------------------------------------
 ## Examples
 
-10 PINMODE P1(1) OUTPUT   
-// Identify the GATT Service 25FB9E92-1616-448D-B5A3-F70A64BDA73A    
-40 GATT SERVICE "25FB9E92-1616-448D-B5A3-F70A64BDA73A"    
-// Identify the Characteristic D8ABBBE7-F10B-4EC3-B781-DBCBD2334400 as having two states    
-50 GATT CHARACTERISTIC "D8ABBBE7-F10B-4EC3-B781-DBCBD2334400" "On/Off"    
-// When the characteristic is written call the sub-routine    
-60 GATT READ WRITE A ONWRITE GOSUB 200    
-70 GATT END  
-200 P1(1)=0  
-210 RETURN  
+`10 PINMODE P1(1) OUTPUT   `  
+`40 // Identify the GATT Service 25FB9E92-1616-448D-B5A3-F70A64BDA73A    `  
+`41 GATT SERVICE "25FB9E92-1616-448D-B5A3-F70A64BDA73A"    `  
+`50 // Identify the Characteristic D8ABBBE7-F10B-4EC3-B781-DBCBD2334400 as having two states    `  
+`51 GATT CHARACTERISTIC "D8ABBBE7-F10B-4EC3-B781-DBCBD2334400" "On/Off"    `  
+`60 // When the characteristic is written call the sub-routine    `  
+`61 GATT READ WRITE A ONWRITE GOSUB 200    `  
+`71 GATT END  `  
+`201 P1(1)=0  `  
+`210 RETURN  `  
 

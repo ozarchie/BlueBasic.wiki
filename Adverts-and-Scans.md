@@ -17,7 +17,16 @@ _**Beacons**_ are BLE peripherals that use advertisements exclusively, without a
 
 A device which is discoverable can either be in **Limited** Discoverable Mode or **General** Discoverable Mode. Limited Discoverable Mode is used to suggest that the device should have a high priority to scanning devices and often the advertising interval used when in this mode is faster than when in the General Discoverable Mode. A device will be in Limited Discoverable Mode for a limited time only and the core specification recommends this be no more than one minute.
 
-## Examples
+The BlueBasic code in the BLE modules provides a number of pre-determined Services and Characteristics for communication
+####Service    
+Comms - 25FB9E91-1616-448D-B5A3-F70A64BDA73A  
+####Characteristics    
+Read  - D6AF9B3C-FE92-1CB2-F74B-7AFB7DE57E6D  // Subscribing to this characteristic dumps the Basic program  
+Write - C3FBC9E2-676B-9FB5-3749-2F471DCF07B2  
+
+-------------------------------------------------
+-------------------------------------------------
+### Examples
 <i>
 10 ADVERT GENERAL  
 20 ADVERT NAME "Honda"  

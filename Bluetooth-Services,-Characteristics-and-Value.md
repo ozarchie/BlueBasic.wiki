@@ -16,7 +16,7 @@ Sometimes Characteristics represent configuration data such as the frequency at 
   
 --------------------------------------------
 ## Examples
-<i>
+
 10 PINMODE P1(1) OUTPUT   
 // Identify the GATT Service 25FB9E92-1616-448D-B5A3-F70A64BDA73A    
 40 GATT SERVICE "25FB9E92-1616-448D-B5A3-F70A64BDA73A"    
@@ -27,4 +27,4 @@ Sometimes Characteristics represent configuration data such as the frequency at 
 70 GATT END  
 200 P1(1)=0  
 210 RETURN  
-</i>
+

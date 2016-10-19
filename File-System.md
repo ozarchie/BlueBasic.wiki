@@ -20,16 +20,13 @@ Note:
 -----------------------------------------------------------
 
 ## Examples
-10 OPEN 0, TRUNCATE "A"  // Opens file 'A' on stream 0
-20 WRITE # 0, W  
-21 CLOSE 0  
-22 OPEN 1, READ "Z"  
-30 READ # 1, B
-
-40 L = EOF(1)
-
-50 CLOSE 1
-
+10 OPEN 0, TRUNCATE "A"  // Open file 'A' on stream 0 for writing  
+20 WRITE # 0, W          // Writes variable W to file 'A'   
+21 CLOSE 0               // Close file 'A'    
+22 OPEN 1, READ "A"      // Open file 'A' on stream 1 for reading   
+30 READ # 1, B           // Read file 'A' into variable B    
+40 L = EOF(1)  
+50 CLOSE 1  
 
 
 

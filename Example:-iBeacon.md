@@ -1,11 +1,11 @@
-### Captured advertisement data
+### Example Captured advertisement data
 
 4C00 02 15 74278BDAB64445208F0C720EAF059935 0002 0004 C5
 
-<i>company identifier (2 bytes)
+<i>Apple company identifier (2 bytes)
 type (1 byte)
 data length (1 byte)
-uuid (16 bytes)
+proximity uuid (16 bytes)
 major (2 bytes)
 minor (2 bytes)
 RSSI @ 1m (1 byte)  
@@ -13,11 +13,11 @@ RSSI @ 1m (1 byte)
 
 ----------------------------------------------------
 
-###Data Explanation
+###Advertisement Data Explanation
 Apple Company Identifier (Little Endian), 0x004c  
 data type, 0x02 => iBeacon    
 data length, 0x15 = 21    
-uuid: 74278BDAB64445208F0C720EAF059935    
+company proximity uuid: 74278BDAB64445208F0C720EAF059935    
 major: 0002    
 minor: 0004    
 measured power at 1 meter: 0xc5 = -59  

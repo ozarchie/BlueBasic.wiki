@@ -30,13 +30,13 @@ measured power at 1 meter: 0xc5 = -59
 10 // "A Simple iBeacon service"
 20 DIM M(5)
 30 // "Major (0-65535)"
-40 M(0) = 0
-41 M(1) = 2
-50 // "Minor (0-65535)"
-60 M(2) = 0
-61 M(3) = 4
-70 // "Power"
-80 M(4) = 0xC5
+31 M(0) = 0
+32 M(1) = 2
+40 // "Minor (0-65535)"
+41 M(2) = 0
+42 M(3) = 4
+50 // "Power"
+51 M(4) = 0xC5
 100 // Setup ADVERT  
 101 ADVERT GENERAL
 102 ADVERT CUSTOM "FF 4C 00 02 15" "74 27 8B DA B6 44 45 20 8F 0C 72 0E AF 05 99 35" M "00"

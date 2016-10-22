@@ -10,25 +10,25 @@
 Bluetooth Smart has two ways of communicating. The first one is using **advertisements**, where a BLE peripheral device broadcasts packets to every device around it. The receiving device can then act on this information or connect to receive more information. The second way to communicate is to receive packets using a connection, where both the peripheral and central send packets.
 
 When a BLE peripheral device is in advertising mode, advertising packets are sent periodically on each advertising channel. The time interval between packets has both a fixed interval and a random delay. The advertising packet can contain a number of data packets as long as the total packet data does not exceed 26 bytes. Each data packet consists of one byte for the length of the packet, followed by the data. The first byte of the packet data indicates the type of data following in the packet.  The list below is a list of Advertising Data types commonly used by peripherals.   
-```
-FLAGS = 0x01  
-INCOMPLETE_LIST_16BIT_SERVICE_IDS = 0x02  
-COMPLETE_LIST_16BIT_SERVICE_IDS = 0x03  
-INCOMPLETE_LIST_32BIT_SERVICE_IDS = 0x04  
-COMPLETE_LIST_32BIT_SERVICE_IDS = 0x05  
-INCOMPLETE_LIST_128BIT_SERVICE_IDS = 0x06  
-COMPLETE_LIST_128BIT_SERVICE_IDS = 0x07   
-SHORTENED_LOCAL_NAME = 0x08  
-COMPLETE_LOCAL_NAME = 0x09   
-TX_POWER_LEVEL = 0x0A   
-DEVICE_ID = 0x10  
-SLAVE_CONNECTION_INTERVAL_RANGE = 0x12  
-LIST_128BIT_SOLICITATION_IDS = 0x15   
-SERVICE_DATA = 0x16   
-APPEARANCE = 0x19  
-ADVERTISING_INTERVAL = 0x1A  
-MANUFACTURER_SPECIFIC_DATA = 0xFF  
-```	
+
+| FLAGS | 0x01 |    
+| INCOMPLETE_LIST_16BIT_SERVICE_IDS | 0x02 |  
+| COMPLETE_LIST_16BIT_SERVICE_IDS | 0x03 |  
+| INCOMPLETE_LIST_32BIT_SERVICE_IDS | 0x04 |  
+| COMPLETE_LIST_32BIT_SERVICE_IDS | 0x05 |  
+| INCOMPLETE_LIST_128BIT_SERVICE_IDS | 0x06 |  
+| COMPLETE_LIST_128BIT_SERVICE_IDS | 0x07 |   
+| SHORTENED_LOCAL_NAME | 0x08 |  
+| COMPLETE_LOCAL_NAME | 0x09 |   
+| TX_POWER_LEVEL | 0x0A |   
+| DEVICE_ID | 0x10 |  
+| SLAVE_CONNECTION_INTERVAL_RANGE | 0x12 |  
+| LIST_128BIT_SOLICITATION_IDS | 0x15 |   
+| SERVICE_DATA | 0x16 |   
+| APPEARANCE | 0x19 |  
+| ADVERTISING_INTERVAL | 0x1A |  
+| MANUFACTURER_SPECIFIC_DATA | 0xFF |  
+
 When a BLE peripheral device is responding to a **scan request**, the Scan Response packet has the same packet format as the advertisement, with the exception of the type on the higher layer indicating it’s a scan response instead of an advertisement. The scan response can provide the device name or other services not mentioned in the advertising packet.  
 
 _**Beacons**_ are BLE peripherals that use advertisements exclusively, without allowing connections.

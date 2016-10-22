@@ -1,25 +1,30 @@
+##Advertise Custom Data
+See "Adverts and Scans" for a description of the advertising payload.  
 
 
 -----------------------------------------------------
 
-### Custom Example Read DHT22 data every 5s and advertise it every 2s
+### Custom Example
+#### Read DHT22 data every 5s and advertise it every 2s
 
 ```
 NEW
 1 AUTORUN ON
-10 DIM V(6)
-11 DIM D(6)
-12 D(0)=0xFF
+10 // "Set global varalbles"
+11 DIM V(6)
+12 DIM D(6)
+13 D(0)=0xFF
 15 PINMODE P1(1) OUTPUT
 16 P1(1) = 1
-17 GOSUB 1001
+17 // "Initial read"
+18 GOSUB 1001
 20 // "3200 = Advertise every 2 seconds"
 21 T = 3200
 22 BTPOKE LIM_DISC_ADV_INT_MIN, T
 23 BTPOKE LIM_DISC_ADV_INT_MAX, T
 24 BTPOKE GEN_DISC_ADV_INT_MIN, T
 25 BTPOKE GEN_DISC_ADV_INT_MAX, T
-40 // "Identify as DHT22"
+40 // "Identify as DHT22-00n"
 41 ADVERT GENERAL
 42 ADVERT NAME "DHT22-001"
 45 ADVERT CUSTOM D
@@ -27,6 +32,7 @@ NEW
 60 // "Read DHT Data every 5secs"
 61 DELAY 5000
 62 GOSUB 1001
+68 // "Go back to ADVERT section to update D"
 69 GOTO 41
 99 RETURN
 1000 // "Read DHT22, Flash LED"

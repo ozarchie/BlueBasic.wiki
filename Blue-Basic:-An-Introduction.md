@@ -1,6 +1,13 @@
 # Introduction
 
-Blue Basic is a heavily modified port of the TinyBasic interpreter developed to run on the Texas Instruments CC2540 and CC2541 Bluetooth LE chips (BLE) (see [http://www.ti.com/product/CC2540](http://www.ti.com/product/CC2540) and [http://www.ti.com/product/CC2541](http://www.ti.com/product/CC2541)).
+**Tim Wilkinson** created BlueBasic in 2014. It is a very capable interpreter for setting up simple CC2540 and CC2541 Bluetooth LE based devices, such as the HM-10. BlueBasic is a heavily modified port of the TinyBasic interpreter developed to run on the Texas Instruments CC2540 and CC2541 Bluetooth LE chips (BLE) (see [http://www.ti.com/product/CC2540](http://www.ti.com/product/CC2540) and [http://www.ti.com/product/CC2541](http://www.ti.com/product/CC2541)).
+
+# Getting started
+1. Get some HM-10 or compatible modules (e.g. almost any Chinese beacon/ibeacon  )
+1. Buy or build a programmer such as the CCDebugger  
+1. Program the hex files [https://github.com/aanon4/BlueBasic/tree/master/hex](https://github.com/aanon4/BlueBasic/tree/master/hex) into the devices  
+1. Use Tims [aanon] console app (Macintosh) or Piotrs [0xFACE] bbconsole/loader (linux) [https://github.com/0xFACE] - they are also in this git repository.  
+1. Load and execute the TinyBasic programs using the consoles, or the BlueBasic-loader script.  
 
 # Motivation
 

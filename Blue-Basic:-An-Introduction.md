@@ -7,7 +7,8 @@
 1. Buy or build a programmer such as the CCDebugger  
 1. Program the hex files [https://github.com/aanon4/BlueBasic/tree/master/hex](https://github.com/aanon4/BlueBasic/tree/master/hex) into the devices  
 1. Use Tims [aanon] console app (Macintosh) or Piotrs [0xFACE] bbconsole/loader (linux) [https://github.com/0xFACE] - they are also in this git repository.  
-1. Load and execute the TinyBasic programs using the consoles, or the BlueBasic-loader script.  
+1. Load and execute the TinyBasic programs using the consoles, or the BlueBasic-loader script. 
+1. Use this guide - [Getting started with your own hardware](./Getting-started:-Hello-World) 
 
 # Motivation
 

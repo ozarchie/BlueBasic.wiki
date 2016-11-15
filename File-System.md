@@ -14,8 +14,19 @@ Files are organised as up to 255 records, each record being up to 250 bytes long
 
 Note:  
 26 files are supported, named A-Z. You can open the same file on two different streams, one for writing, one for reading.  
-  
-<i>I am not sure how EOF works. It returns a value of 0 or 1, but does not seem to indicate that you have reached the end of data. (Opening a file in READ mode, EOF() always seems to return 0, while opening a file in TRUNCATE|APPEND mode EOF() returns 1?)</i>  
+
+EOF reports if the file exists or not. EOF does not reflect if the end of the file has been reached.
+Consequently when opening a file in TRUNCATE mode the file is deleted and EOF reports 1.
+
+    10 OPEN 0, READ "A"
+    20 IF EOF(0) = 0
+    30  PRINT "File A exists."
+    40 ELSE
+    50  PRINT "File A does not exist."
+    60 END
+
+<del><i>I am not sure how EOF works. It returns a value of 0 or 1, but does not seem to indicate that you have reached the end of data. (Opening a file in READ mode, EOF() always seems to return 0, while opening a file in TRUNCATE|APPEND mode EOF() returns 1?)</i></del>
+
 
 -----------------------------------------------------------
 
@@ -27,6 +38,5 @@ Note:
 30 READ # 1, B           // Read file 'A' into variable B    
 40 L = EOF(1)  
 50 CLOSE 1  
-
 
 

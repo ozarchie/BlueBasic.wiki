@@ -12,8 +12,14 @@
 The CC254X has many input and output pins which can be used in a program.  
 These are managed in three groups -: P0, P1 and P2.  
 P0 and P1 have 8 pins each (0 to 7) while P2 has 5 pins (0 to 5).  
-The mode for each pin can be set independently of other pins, but there are a few occasions when pins in the same group must have the same properties. For example, if one pin in group P0 is set to PULLUP, then no other pin in that group can be set to PULLDOWN.
+After reset, P0 pins are configured as a general-purpose I/O input with pull-up resistor (except P1.0 and P1.1, which do not have pull-up or pull-down capability)  
+The output drive strength is 4 mA on all outputs, except for the two high-drive outputs, P1.0 and P1.1, which each have 20-mA output drive strength.  
+The mode for each pin can be set independently of other pins, but there are a few occasions when pins in the same group must have the same properties.  
+For example, if one pin in group P0 is set to PULLUP, then no other pin in that group can be set to PULLDOWN.
 
+See http://www.ti.com/lit/ug/swru191f/swru191f.pdf  
+for a complete guide.  
+  
 Pins are addressed by group, and pin within that group:  
 [BlueBasic pin naming convention](Pin-names-and-uses)
   

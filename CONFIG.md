@@ -18,7 +18,7 @@ For example:
 ```
 
 
-Line 1000 above sets the power mode on the BlueBasic board to Mode 1.  
+Line 1000 above sets the power mode on the TW (Petra) BlueBasic board to Mode 1.  
 Mode 0: Boost converter is always off  
 Mode 1: Boost converter if always on  
 Mode 2: Boost convert is on when awake, off when asleep  

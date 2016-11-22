@@ -5,7 +5,8 @@
 
 ## Description
 
-Set the power mode for BlueBasic board.
+Set the power mode for BlueBasic board.  
+This is specific to Tim Wilkinson's board and the on-board power supply.
 Set the current millisecond timer.
 
 For example:
